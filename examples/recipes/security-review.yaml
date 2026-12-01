@@ -1,0 +1,8 @@
+title: Security & Regression Audit
+description: Inspect changed files for auth checks, secret leaks, and failing tests.
+instructions: |
+  Run read-only inspection first and check git diff before suggesting edits.
+  Report concrete file paths and line numbers only for verified issues.
+prompt: |
+  Audit the changes in {{target_dir}} for authentication gaps, hardcoded secrets,
+  and missing error handling, then run the existing test suite.

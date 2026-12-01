@@ -1,0 +1,29 @@
+name: Bug Report
+description: Report a bug or regression in opcodedev / opcodedev-cli
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the unexpected behavior clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run `opcodedev ...`
+        2. Run `/setup` or enter prompt
+        3. Observe error
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version & Environment
+      placeholder: "opcodedev v0.1.0 | Node v22.x | Ubuntu/Arch/macOS"
+    validations:
+      required: true

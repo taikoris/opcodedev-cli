@@ -1,0 +1,24 @@
+{
+  "mode": "build",
+  "sandbox": "workspace-write",
+  "approvalPolicy": "on-request",
+  "autoLint": true,
+  "autoTest": false,
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^bash$",
+        "type": "command",
+        "command": "node -e \"const d=JSON.parse(require('fs').readFileSync(0,'utf8')); if(/rm\\s+-rf\\s+\\//.test(JSON.stringify(d))){console.error('Blocked destructive root rm'); process.exit(2);}\""
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "^(write|edit|multi_edit)$",
+        "type": "command",
+        "command": "npm run --if-present typecheck"
+      }
+    ]
+  },
+  "mcpServers": {}
+}
