@@ -1,0 +1,19 @@
+OpcodeDev CLI (opcodedev / opcodedev-cli) Distribution License
+
+Copyright (c) 2026 TAIKORIS / OpcodeDev Contributors.
+
+1. Compiled CLI Distribution:
+   The compiled OpcodeDev CLI binaries and release archives are provided as
+   proprietary software. You may install and execute the CLI on your devices for
+   personal or commercial software development, subject to applicable provider
+   terms of service. Redistribution of modified binaries without prior written
+   permission is not permitted.
+
+2. Documentation, Plugins, Recipes, and Examples (MIT License):
+   All documentation, plugin templates, example hooks, recipes, devcontainer
+   definitions, and installer scripts in this repository (`plugins/`, `examples/`,
+   `.devcontainer/`, `install.sh`) are licensed under the MIT License:
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of these auxiliary files to use, copy, modify, merge, publish, and distribute
+   them freely, provided this notice is preserved.
